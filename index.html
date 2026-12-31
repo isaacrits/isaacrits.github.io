@@ -38,7 +38,7 @@ section{background:#061b1570}
 h2{font-size:clamp(36px,3.5vw,50px)}
 h3,.serif,.lead{font-size:clamp(24px,2.1vw,31px);line-height:1.2}
 .grid,.split{display:grid}
-.grid{grid-template-columns:repeat(3,1fr);gap:5%;margin-top:42px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 5%;margin-top:42px}
 article{border-top:1px solid var(--line);padding-top:24px}
 article h3{color:var(--gold)}
 .split{grid-template-columns:39% 61%}
@@ -53,7 +53,7 @@ footer{text-align:right;font-size:14px;padding:20px 0}
 @media(max-width:1050px){
 .wrap{width:90%}.hero>div{width:61%}.hero p{max-width:95%}
 .art{object-position:82% center;opacity:.38}
-.grid{gap:3%}
+.grid{column-gap:3%}
 }
 @media(max-width:760px){
 nav{height:auto;display:block;padding:19px 0 14px}.brand{font-size:27px}
@@ -89,9 +89,22 @@ article+article,.split>div+div,.lead{margin-top:30px}
 <section id="services"><div class="wrap">
 <h2 class="title">Services</h2>
 <div class="grid">
-  <article><h3>Risk assessment &amp; threat mapping</h3></article>
-  <article><h3>Data collection &amp; analysis</h3></article>
-  <article><h3>Custom software solutions</h3></article>
+  <article>
+    <h3>OSINT, asset, and threat mapping</h3>
+    <p>Trace your organization’s assets and risk exposure. Identify and evaluate the threats that could compromise your operations.</p>
+  </article>
+  <article>
+    <h3>Strategic intelligence analysis</h3>
+    <p>Qualitative and quantitative forecasting to assess future scenarios and equip decision-makers with foresight.</p>
+  </article>
+  <article>
+    <h3>Custom software solutions</h3>
+    <p>Tailored automation to collect and analyze information specific to your needs. Develop and retain organizational wisdom with custom knowledge graphs, dashboards, and data management.</p>
+  </article>
+  <article>
+    <h3>Operational security consulting</h3>
+    <p>Train your team on operational security best practices to guard against future threats.</p>
+  </article>
 </div></div></section>
 <section id="experience" class="wrap split">
 <div><div class="label">Experience</div><h2>Past clients</h2></div>
